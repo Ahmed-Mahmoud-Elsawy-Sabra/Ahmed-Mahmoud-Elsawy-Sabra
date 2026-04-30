@@ -22,7 +22,6 @@
 - Automating cloud infrastructure on AWS using Terraform & Ansible
 - Currently working on **Smart Meds** — a full DevSecOps capstone (CI/CD + IaC + Monitoring + Security)
 - Completed 3 national training programs: **DEPI · NTI · ITI**
-- Goal: Cloud / SRE Engineer role in Europe
 
 ---
 
