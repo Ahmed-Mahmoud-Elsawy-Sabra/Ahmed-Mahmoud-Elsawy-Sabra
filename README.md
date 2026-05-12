@@ -92,5 +92,5 @@
 ## Connect
 
 - Email: ahmedmahmoudelsawysabra@gmail.com
-- LinkedIn: [ahmed-mahmoud-elsawy](https://www.linkedin.com/in/ahmed-mahmoud-elsawy-b37b31263/)
-- Portfolio: [netlify site](https://6956af4f2932d0009f7b725a--gilded-starship-fd71c4.netlify.app/)
+- LinkedIn: [ahmed-mahmoud-elsawy](https://www.linkedin.com/in/ahmed-mahmoud-elsawy-/)
+
