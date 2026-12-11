@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="Ahmed Elsawy — DevOps and DevSecOps" />
+<img src="assets/profile-banner.svg" alt="Ahmed Elsawy — DevOps and DevSecOps" width="100%" />
 
-<img src="assets/engineering-focus.svg" width="96%" alt="Cloud Infrastructure, DevOps Engineering, DevSecOps and Kubernetes Security research" />
+<img src="assets/engineering-focus.svg" alt="Cloud Infrastructure, DevOps Engineering, DevSecOps and Kubernetes Security research" width="100%" />
 
 <a href="https://www.linkedin.com/in/ahmed-mahmoud-elsawy-b37b31263/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:ahmedmahmoudelsawysabra@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -122,25 +122,43 @@ Setting up monitoring, logging, and security tooling as part of the application 
 
 <div align="center">
 <a href="https://github.com/nhahub/NHA-4-145/tree/ansible-k8s">
-<img src="assets/smart-meds.svg" width="100%" alt="Smart Meds cloud-native infrastructure project" />
+<img src="assets/smart-meds.svg" alt="Smart Meds cloud-native infrastructure project" width="100%" />
 </a>
 </div>
 
-A chronic-disease medication distribution platform. The application source lives in the `main` branch, while the infrastructure automation and Kubernetes deployment implementation is maintained in the **`ansible-k8s` branch**.
+Smart Meds is a **chronic-disease medication management platform**. The application code is in the `main` branch; the infrastructure, Ansible automation, Kubernetes manifests, and deployment tooling are in **`ansible-k8s`**.
 
-**My role — Cloud, Ansible & Kubernetes**
+The platform is designed as a cloud-hosted, containerized application: AWS EC2 provides the compute layer, Ansible prepares the Linux hosts, kubeadm bootstraps Kubernetes, and Helm/Argo CD handle application delivery. Prometheus and Grafana provide metrics and dashboards, while Loki and Promtail provide centralized log collection.
 
-- Worked on the AWS EC2 environment described by the project inventory: a Kubernetes control-plane node, two worker nodes, and a separate Jenkins host.
-- Took responsibility for Ansible-based host preparation and configuration automation.
-- Automated Kubernetes cluster provisioning with kubeadm, worker-node joining, and Calico CNI networking.
-- Worked on container runtime setup and the supporting Linux configuration: packages, kernel modules, sysctl, swap, SELinux, and firewall settings.
-- Set up Kubernetes application delivery using Helm and Argo CD.
-- Installed and configured monitoring and logging components: Prometheus, Grafana, Loki, and Promtail.
-- Handled installation and configuration of supporting DevOps tools across the project environment.
+**My responsibility — Cloud Infrastructure & DevOps**
+
+- Prepared and configured the AWS/Linux environment and automated host configuration with Ansible.
+- Worked on Kubernetes cluster provisioning with kubeadm, joining worker nodes, and configuring Calico networking.
+- Installed and configured Docker/containerd and Kubernetes prerequisites, including kernel modules, sysctl, swap, SELinux, and firewall rules.
+- Set up application delivery components using Helm and Argo CD, including the GitOps Application configuration.
+- Installed and configured the monitoring and logging stack: Prometheus, Grafana, Loki, and Promtail.
+- Installed and configured the supporting DevOps tools used across the project workflow.
 
 **Infrastructure & platform:** AWS EC2 · Linux · Ansible · Docker · containerd · Kubernetes · kubeadm · Calico · Helm · Argo CD
 
 **Observability & delivery toolchain:** Prometheus · Grafana · Loki · Promtail · Jenkins · GitHub Actions · SonarQube · Trivy · OWASP ZAP
+
+#### Deployment footprint — configuration-based figures
+
+| Area | Configured / documented value |
+|---|---:|
+| Cloud compute inventory | **4 EC2 instances** |
+| Kubernetes cluster | **3 nodes** — 1 control plane + 2 workers |
+| Separate CI host | **1 Jenkins instance** |
+| Helm values replica target | **3 minimum / 10 maximum** |
+| Per-pod resource request | **250m CPU / 256Mi memory** |
+| Per-pod resource limit | **500m CPU / 512Mi memory** |
+| Prometheus retention | **15 days** |
+| Monitoring storage values | **50Gi Prometheus / 100Gi Loki** |
+| Monitoring stack readiness guide | **~5–10 minutes** |
+| Argo CD setup guide | **~3–5 minutes** |
+
+> **Important configuration note:** the repository contains more than one deployment definition. `helm-values.yaml` specifies 3–10 replicas and the resource values above, while `smart-meds-deployment.yaml` separately defines one frontend pod and one backend pod. These are configuration targets, not proof of the live replica count. The actual count depends on which deployment path was applied and the cluster's runtime state. The time figures are guide estimates, not measured benchmarks.
 
 <div align="center">
 
@@ -186,7 +204,7 @@ flowchart TB
 
 </details>
 
-*Repository references: [Ansible & Kubernetes branch](https://github.com/nhahub/NHA-4-145/tree/ansible-k8s) · [Application branch](https://github.com/nhahub/NHA-4-145/tree/main). The diagram describes the repository configuration, not a claim that the environment is currently running in production.*
+*Repository references: [Ansible & Kubernetes branch](https://github.com/nhahub/NHA-4-145/tree/ansible-k8s) · [Application branch](https://github.com/nhahub/NHA-4-145/tree/main). The diagram represents the repository deployment design, not a claim of a currently running production environment.*
 
 ---
 
@@ -194,7 +212,7 @@ flowchart TB
 
 <div align="center">
 
-<img src="assets/kubernetes-security.svg" width="100%" alt="Kubernetes security research focus" />
+<img src="assets/kubernetes-security.svg" alt="Kubernetes security research focus" width="100%" />
 
 </div>
 
@@ -221,7 +239,7 @@ My additional research specialization is **Kubernetes Security and Cloud-Native 
 
 <div align="center">
 
-<img src="assets/platform-workflow.svg" width="100%" alt="Animated platform engineering workflow: Terraform, Ansible, Docker, Kubernetes and Grafana" />
+<img src="assets/platform-workflow.svg" alt="Animated platform engineering workflow: Terraform, Ansible, Docker, Kubernetes and Grafana" width="100%" />
 
 </div>
 
