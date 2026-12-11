@@ -123,7 +123,7 @@ Setting up monitoring, logging, and security tooling as part of the application 
 
 <div align="center">
 <a href="https://github.com/nhahub/NHA-4-145/tree/ansible-k8s">
-<img src="assets/smart-meds.svg" alt="Smart Meds cloud-native infrastructure" width="100%" />
+<img src="assets/smart-meds.svg" alt="Smart Meds — Cloud Infrastructure, Kubernetes and DevOps" width="100%" />
 </a>
 </div>
 
