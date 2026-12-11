@@ -4,12 +4,14 @@
 
 <img src="assets/profile-banner.svg" width="100%" alt="Ahmed Elsawy — DevOps and DevSecOps" />
 
+<img src="assets/engineering-focus.svg" width="96%" alt="Cloud Infrastructure, DevOps Engineering, DevSecOps and Kubernetes Security research" />
+
 <a href="https://www.linkedin.com/in/ahmed-mahmoud-elsawy-b37b31263/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:ahmedmahmoudelsawysabra@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/Ahmed-Mahmoud-Elsawy-Sabra"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://drive.google.com/file/d/1QH49ej36xA4Ak6VbkttR3r14etbtS4Zg/view"><img src="https://img.shields.io/badge/Resume-2563EB?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=A3FF5F&center=true&vCenter=true&width=820&lines=DevOps+Engineer+%7C+Cloud+Infrastructure;DevSecOps+%7C+Automation+%7C+Observability;Kubernetes+Security+Research+Specialization" alt="Animated engineering roles" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2400&pause=700&color=A3FF5F&center=true&vCenter=true&width=860&lines=DevOps+Engineer+%7C+Cloud+Infrastructure;Automate+%E2%80%A2+Deploy+%E2%80%A2+Observe+%E2%80%A2+Secure;Kubernetes+%7C+Ansible+%7C+GitOps;Additional+Research%3A+Kubernetes+Security" alt="Animated engineering roles" />
 
 </div>
 
@@ -24,6 +26,14 @@ strength    = "Infrastructure automation and cloud-native platforms"
 research    = "Kubernetes Security"
 philosophy  = "Automate the repeatable. Secure the critical. Observe the system."
 ```
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/FOCUS-Cloud%20%7C%20DevOps%20%7C%20DevSecOps-0d1117?style=for-the-badge&labelColor=12313a" alt="Engineering focus" />
+<img src="https://img.shields.io/badge/FLAGSHIP_PROJECT-Smart%20Meds-a3ff5f?style=for-the-badge&labelColor=12313a" alt="Flagship project Smart Meds" />
+<img src="https://img.shields.io/badge/RESEARCH-Kubernetes%20Security-35d9e8?style=for-the-badge&labelColor=12313a" alt="Kubernetes Security research" />
+
+</div>
 
 ## ⚡ Engineering Identity
 
@@ -201,6 +211,29 @@ My additional research specialization is **Kubernetes Security and Cloud-Native 
 
 ---
 
+## 🧪 Platform Workflow
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-Infrastructure%20as%20Code-1f6feb?style=for-the-badge" alt="Infrastructure as Code" />
+<img src="https://img.shields.io/badge/02-Configuration%20Automation-8a4fff?style=for-the-badge" alt="Configuration Automation" />
+<img src="https://img.shields.io/badge/03-Container%20Orchestration-326ce5?style=for-the-badge" alt="Container Orchestration" />
+<img src="https://img.shields.io/badge/04-GitOps%20Delivery-ef7b4d?style=for-the-badge" alt="GitOps Delivery" />
+<img src="https://img.shields.io/badge/05-Observability-e6522c?style=for-the-badge" alt="Observability" />
+
+</div>
+
+<details>
+<summary><b>⌘ My engineering loop</b></summary>
+
+```text
+PLAN  ->  PROVISION  ->  CONFIGURE  ->  DEPLOY  ->  OBSERVE
+  ^                                                   |
+  |_________________ IMPROVE & SECURE ________________|
+```
+
+</details>
+
 ## 🛰️ What I Am Building Toward
 
 ```text
@@ -225,9 +258,12 @@ Cloud & Platform Engineering
 
 <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmed-Mahmoud-Elsawy-Sabra&bg_color=0D1117&color=22D3EE&line=A78BFA&point=F8FAFC&area=true&hide_border=true" alt="GitHub activity graph" />
 
+<img width="98%" src="https://github-profile-trophy.vercel.app/?username=Ahmed-Mahmoud-Elsawy-Sabra&theme=algolia&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub profile trophies" />
+
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=Ahmed-Mahmoud-Elsawy-Sabra&style=flat-square&color=22D3EE&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://img.shields.io/github/actions/workflow/status/Ahmed-Mahmoud-Elsawy-Sabra/Ahmed-Mahmoud-Elsawy-Sabra/snake.yml?style=flat-square&label=Contribution%20Snake&logo=githubactions" alt="Contribution snake workflow status" />
 
 </div>
 
@@ -259,5 +295,12 @@ I am interested in **DevOps, Cloud Infrastructure, Platform Engineering, and Dev
 <br/><br/>
 
 <sub>Cloud infrastructure · Containers · Automation · GitOps · Observability</sub>
+
+</div>
+
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1724,100:35D9E8&height=120&section=footer" alt="Animated cyan footer wave" />
 
 </div>
