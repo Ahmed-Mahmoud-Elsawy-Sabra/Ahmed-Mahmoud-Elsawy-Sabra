@@ -1,24 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="t d">
-<title id="t">Ahmed Elsawy — DevOps Engineer</title><desc id="d">Cloud infrastructure and DevOps banner with a compact Kubernetes topology illustration.</desc>
+<title id="t">Ahmed Elsawy — DevOps Engineer</title>
+<desc id="d">Cloud infrastructure and DevOps banner with an animated Kubernetes topology illustration.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071521"/><stop offset=".55" stop-color="#102b35"/><stop offset="1" stop-color="#07111d"/></linearGradient>
  <linearGradient id="neon"><stop stop-color="#a3ff5f"/><stop offset="1" stop-color="#35d9e8"/></linearGradient>
  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#9be8e3" stroke-opacity=".07"/></pattern>
  <radialGradient id="halo"><stop stop-color="#35d9e8" stop-opacity=".2"/><stop offset="1" stop-color="#35d9e8" stop-opacity="0"/></radialGradient>
 </defs>
-<rect width="1200" height="280" rx="24" fill="url(#bg)"/><rect width="1200" height="280" rx="24" fill="url(#grid)"/><circle cx="990" cy="140" r="250" fill="url(#halo)"/>
+<style>
+.halo { transform-origin: 990px 140px; animation: breathe 6s ease-in-out infinite; }
+@keyframes breathe { 0%,100% { transform: scale(1); opacity: .9; } 50% { transform: scale(1.06); opacity: 1; } }
+.flow { stroke-dasharray: 6 8; animation: flow 1.6s linear infinite; }
+@keyframes flow { to { stroke-dashoffset: -28; } }
+.pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-in-out infinite; }
+.pulse.d2 { animation-delay: .8s; }
+.pulse.d3 { animation-delay: 1.6s; }
+@keyframes pulse { 0%,100% { transform: scale(1); opacity: .5; } 50% { transform: scale(1.8); opacity: 1; } }
+.scan { animation: scan 5s ease-in-out infinite; }
+@keyframes scan { 0% { transform: translateY(0); opacity: 0; } 10% { opacity: .35; } 90% { opacity: .35; } 100% { transform: translateY(240px); opacity: 0; } }
+.node { transition: none; }
+.node rect { animation: glow 3s ease-in-out infinite; }
+@keyframes glow { 0%,100% { stroke-opacity: .8; } 50% { stroke-opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .halo, .flow, .pulse, .scan, .node rect { animation: none; } }
+</style>
+<rect width="1200" height="280" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="280" rx="24" fill="url(#grid)"/>
+<circle class="halo" cx="990" cy="140" r="250" fill="url(#halo)"/>
 <text x="64" y="58" fill="#a3ff5f" font-family="monospace" font-size="15" letter-spacing="4">CLOUD • AUTOMATION • SECURITY</text>
 <text x="60" y="132" fill="#f3fbff" font-family="Arial,sans-serif" font-size="58" font-weight="700">Ahmed Elsawy</text>
 <rect x="64" y="153" width="90" height="4" rx="2" fill="url(#neon)"/>
 <text x="64" y="199" fill="#c5d8df" font-family="Arial,sans-serif" font-size="27">DevOps Engineer / DevSecOps</text>
 <text x="64" y="237" fill="#83a5b0" font-family="monospace" font-size="15">BUILD · AUTOMATE · SECURE · OBSERVE</text>
 <g transform="translate(790 30)" fill="none" stroke="url(#neon)" stroke-width="2">
- <rect x="90" y="0" width="180" height="42" rx="10"/>
- <path d="M180 42v28M45 70h270M45 70v27M180 70v27M315 70v27"/>
+ <rect class="node" x="90" y="0" width="180" height="42" rx="10"/>
+ <path class="flow" d="M180 42V70"/><path class="flow" d="M45 70H315"/>
+ <path class="flow" d="M45 70V97"/><path class="flow" d="M180 70V97"/><path class="flow" d="M315 70V97"/>
  <rect x="0" y="97" width="90" height="48" rx="10"/><rect x="135" y="97" width="90" height="48" rx="10"/><rect x="270" y="97" width="90" height="48" rx="10"/>
- <path d="M45 145v28h135m-45-28v28m135-28v28h-90" opacity=".6"/>
+ <path class="flow" d="M45 145V192H90" opacity=".6"/><path class="flow" d="M180 145V173" opacity=".6"/><path class="flow" d="M315 145V192H270" opacity=".6"/>
  <rect x="90" y="173" width="180" height="38" rx="9"/>
 </g>
-<g font-family="Arial,sans-serif" fill="#eaf5f7" font-size="12" text-anchor="middle"><text x="970" y="57">Automation</text><text x="835" y="157">Control</text><text x="970" y="157">Worker 01</text><text x="1105" y="157">Worker 02</text><text x="970" y="197">Observability</text></g>
-<g fill="#a3ff5f"><circle cx="835" cy="126" r="4"/><circle cx="970" cy="126" r="4"/><circle cx="1105" cy="126" r="4"/></g>
+<g font-family="Arial,sans-serif" fill="#eaf5f7" font-size="12" text-anchor="middle">
+ <text x="970" y="57">Automation</text><text x="835" y="157">Control</text><text x="970" y="157">Worker 01</text><text x="1105" y="157">Worker 02</text><text x="970" y="197">Observability</text>
+</g>
+<g fill="#a3ff5f">
+ <circle class="pulse" cx="835" cy="126" r="4"/><circle class="pulse d2" cx="970" cy="126" r="4"/><circle class="pulse d3" cx="1105" cy="126" r="4"/>
+</g>
+<rect class="scan" x="0" y="0" width="1200" height="2" fill="#a3ff5f"/>
 </svg>
