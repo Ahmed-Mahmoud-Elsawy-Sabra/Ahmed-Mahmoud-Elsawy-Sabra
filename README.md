@@ -143,23 +143,30 @@ The platform is designed as a cloud-hosted, containerized application: AWS EC2 p
 
 **Observability & delivery toolchain:** Prometheus · Grafana · Loki · Promtail · Jenkins · GitHub Actions · SonarQube · Trivy · OWASP ZAP
 
-#### Deployment footprint — configuration-based figures
+#### Deployment footprint — verified repository configuration
 
-| Area | Configured / documented value |
-|---|---:|
-| Cloud compute inventory | **4 EC2 instances** |
-| Kubernetes cluster | **3 nodes** — 1 control plane + 2 workers |
-| Separate CI host | **1 Jenkins instance** |
-| Helm values replica target | **3 minimum / 10 maximum** |
-| Per-pod resource request | **250m CPU / 256Mi memory** |
-| Per-pod resource limit | **500m CPU / 512Mi memory** |
-| Prometheus retention | **15 days** |
-| Monitoring storage values | **50Gi Prometheus / 100Gi Loki** |
-| Monitoring stack readiness guide | **~5–10 minutes** |
-| Argo CD setup guide | **~3–5 minutes** |
+| Area | Repository evidence | Interpretation |
+|---|---|---|
+| AWS compute inventory | **4 EC2 hosts** in Ansible inventory | 1 Jenkins host + 1 Kubernetes control plane + 2 workers |
+| Kubernetes topology | **3 nodes** | 1 control plane + 2 workers |
+| Kubernetes version | **v1.28** package repository; kubeadm image pull specifies **v1.28.0** | Version declared by the setup playbook |
+| Container runtime | **containerd** installed and configured with systemd cgroups | Docker is also installed by the same playbook |
+| CNI | **Calico v3.26.1** | Installed through the Tigera operator manifest |
+| Frontend Helm chart | **2 replicas** | Value in `smart-meds-frontend/values.yaml` |
+| Frontend Helm resources | **50m CPU / 64Mi memory request**; **200m / 128Mi limit** | Values in the chart actually referenced by the Argo CD Application |
+| Separate deployment manifest | **1 frontend + 1 backend replica** | `smart-meds-deployment.yaml`; each container requests 250m/256Mi and limits 500m/512Mi |
+| HPA settings | **3–10 replicas, 80% CPU target** | Present in a separate root `helm-values.yaml`; no HPA template is present in the checked-in `smart-meds-frontend` chart, so active HPA is **not verified** |
+| Prometheus | **15-day retention / 50Gi PVC request** | Configured in `monitoring-stack.yml` |
+| Loki | **100Gi persistence request** | Configured in `monitoring-stack.yml` |
+| Application persistence | **10Gi / StorageClass `standard`** | Declared in the separate root `helm-values.yaml`; not in the frontend chart values |
+| Monitoring readiness | **~5–10 minutes** | Deployment-guide estimate, not a measured benchmark |
+| Argo CD readiness | **~3–5 minutes** | Deployment-guide estimate, not a measured benchmark |
 
-> **Important configuration note:** the repository contains more than one deployment definition. `helm-values.yaml` specifies 3–10 replicas and the resource values above, while `smart-meds-deployment.yaml` separately defines one frontend pod and one backend pod. These are configuration targets, not proof of the live replica count. The actual count depends on which deployment path was applied and the cluster's runtime state. The time figures are guide estimates, not measured benchmarks.
+> **How to read these numbers:** they describe checked-in inventory and configuration, not a live AWS/Kubernetes measurement. The repository contains multiple deployment definitions with different replica and resource settings. The Argo CD Application in `argocd-setup.yml` points to `ansible-k8s/smart-meds-frontend`; that chart currently declares **2 frontend replicas**. The separate `smart-meds-deployment.yaml` declares one frontend and one backend replica. The root `helm-values.yaml` contains an HPA configuration block (3–10 replicas, 80% CPU), but the referenced frontend chart has no HPA template, so do not describe autoscaling as active without verifying the live cluster.
 
+**Not specified in the checked-in infrastructure branch:** EC2 instance families/sizes, per-node vCPU/RAM/disk, actual running replica count, Metrics Server status, Cluster Autoscaler, and live PVC binding/storage consumption. These should remain unpublished until confirmed from AWS and `kubectl`.
+
+**CI/CD and security integration:** the deployment guide describes a GitHub Actions → Docker Hub → Argo CD flow. However, this branch contains no `.github/workflows` pipeline definition, so it is documented workflow intent rather than independently verifiable pipeline configuration here. Trivy, SonarQube, and OWASP ZAP are mentioned in the broader project toolchain, but their integration stages are not demonstrated by the files in this branch.
 <div align="center">
 
 <a href="https://github.com/nhahub/NHA-4-145/tree/ansible-k8s"><img src="https://img.shields.io/badge/Explore_Infrastructure_&_Kubernetes-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Explore infrastructure and Kubernetes branch" /></a>
