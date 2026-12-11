@@ -34,33 +34,29 @@ approach: Build it | Automate it | Secure it | Observe it
 
 ## 🧬 Platform DNA
 
-**Cloud & Systems**
+<div align="center">
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111)
-![Red Hat](https://img.shields.io/badge/Red_Hat-EE0000?style=flat-square&logo=redhat&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Huawei Cloud](https://img.shields.io/badge/Huawei_Cloud-FF0000?style=flat-square&logo=huawei&logoColor=white)
+**Cloud & Infrastructure**
 
-**Containers, Delivery & IaC**
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp,terraform,linux,bash,python&theme=dark" alt="Cloud and infrastructure technologies" />
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+**Containers, Delivery & GitOps**
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,ansible,jenkins,githubactions,git,github&theme=dark" alt="Containers and delivery technologies" />
+
+**Observability, Security & Tooling**
+
+<img src="https://skillicons.dev/icons?i=prometheus,grafana,nginx,vscode&theme=dark" alt="Observability and engineering tools" />
+
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-
-**Observability & Security**
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Loki](https://img.shields.io/badge/Loki-F5A800?style=flat-square&logo=grafana&logoColor=111111)
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white)
 ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![ELK Stack](https://img.shields.io/badge/ELK_Stack-005571?style=flat-square&logo=elastic&logoColor=white)
+![Alertmanager](https://img.shields.io/badge/Alertmanager-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
+
+</div>
 
 ---
 
@@ -104,16 +100,19 @@ A lightweight Bash-based monitoring utility for tracking essential Linux host re
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 Smart Meds — DevOps Capstone
+### 🏥 Smart Meds — Cloud & DevOps Capstone
 
-A cloud-native DevSecOps capstone for a chronic medication management platform, bringing deployment automation, orchestration, and monitoring together.
+A chronic-disease medication distribution platform where patients can check medication availability and reserve appointments. The application includes account access, patient profiles, hospital/medicine lookup, appointment booking, and appointment history.
 
-- Jenkins-based CI/CD workflow
-- Docker images and Kubernetes deployment
-- Helm, HPA, and Argo CD GitOps workflow
-- Infrastructure automation and monitoring/security tooling
+**My responsibility — Cloud & DevOps**
+- Took ownership of the cloud environment and Kubernetes deployment work.
+- Handled Ansible-based server/configuration automation.
+- Set up and installed the supporting DevOps toolchain across the project.
+- Worked across container orchestration, deployment, monitoring, logging, and security tooling.
 
-**Stack:** Jenkins · Docker · Kubernetes · Helm · Argo CD · Terraform · Ansible · Prometheus · Grafana
+**Project toolchain:** Docker · Kubernetes · Helm · Argo CD · Terraform · Ansible · GitHub Actions · Prometheus · Grafana · ELK · SonarQube · Trivy · OWASP ZAP
+
+**Code:** [Smart Meds application repository](https://github.com/nhahub/NHA-4-145) · *The public repository currently exposes the application-side HTML/CSS/JavaScript; the DevOps/cloud work is described here separately from that frontend code.*
 
 </td>
 <td width="50%" valign="top">
