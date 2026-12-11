@@ -122,96 +122,29 @@ Setting up monitoring, logging, and security tooling as part of the application 
 
 <div align="center">
 <a href="https://github.com/nhahub/NHA-4-145/tree/ansible-k8s">
-<img src="assets/smart-meds.svg" alt="Smart Meds cloud-native infrastructure project" width="100%" />
+<img src="assets/smart-meds.svg" alt="Smart Meds cloud-native infrastructure" width="100%" />
 </a>
 </div>
 
-Smart Meds is a **chronic-disease medication management platform**. The application code is in the `main` branch; the infrastructure, Ansible automation, Kubernetes manifests, and deployment tooling are in **`ansible-k8s`**.
+A chronic-disease medication management platform. I focused on the **cloud infrastructure and DevOps layer**: preparing AWS/Linux hosts, automating configuration with Ansible, provisioning a kubeadm Kubernetes cluster, and setting up application delivery and observability.
 
-The platform is designed as a cloud-hosted, containerized application: AWS EC2 provides the compute layer, Ansible prepares the Linux hosts, kubeadm bootstraps Kubernetes, and Helm/Argo CD handle application delivery. Prometheus and Grafana provide metrics and dashboards, while Loki and Promtail provide centralized log collection.
+**My engineering work**
+- Automated Linux host preparation and configuration using **Ansible**.
+- Provisioned a **3-node Kubernetes cluster** on AWS EC2 (1 control plane, 2 workers) and configured **Calico CNI**.
+- Installed and configured the container runtime, Kubernetes components, and supporting infrastructure.
+- Configured **Helm and Argo CD** for Kubernetes application delivery.
+- Set up **Prometheus, Grafana, Loki, and Promtail** for metrics, dashboards, and centralized logging.
 
-**My responsibility — Cloud Infrastructure & DevOps**
+**Core stack:** AWS EC2 · Linux · Ansible · Docker · containerd · Kubernetes · kubeadm · Calico · Helm · Argo CD · Prometheus · Grafana · Loki · Promtail
 
-- Prepared and configured the AWS/Linux environment and automated host configuration with Ansible.
-- Worked on Kubernetes cluster provisioning with kubeadm, joining worker nodes, and configuring Calico networking.
-- Installed and configured Docker/containerd and Kubernetes prerequisites, including kernel modules, sysctl, swap, SELinux, and firewall rules.
-- Set up application delivery components using Helm and Argo CD, including the GitOps Application configuration.
-- Installed and configured the monitoring and logging stack: Prometheus, Grafana, Loki, and Promtail.
-- Installed and configured the supporting DevOps tools used across the project workflow.
+**Repository configuration snapshot:** Kubernetes **v1.28**; frontend Helm chart configured for **2 replicas**. These are checked-in configuration values, not claims about live production capacity or measured performance. The repository also contains separate deployment definitions, so replica settings differ by manifest.
 
-**Infrastructure & platform:** AWS EC2 · Linux · Ansible · Docker · containerd · Kubernetes · kubeadm · Calico · Helm · Argo CD
-
-**Observability & delivery toolchain:** Prometheus · Grafana · Loki · Promtail · Jenkins · GitHub Actions · SonarQube · Trivy · OWASP ZAP
-
-#### Deployment footprint — verified repository configuration
-
-| Area | Repository evidence | Interpretation |
-|---|---|---|
-| AWS compute inventory | **4 EC2 hosts** in Ansible inventory | 1 Jenkins host + 1 Kubernetes control plane + 2 workers |
-| Kubernetes topology | **3 nodes** | 1 control plane + 2 workers |
-| Kubernetes version | **v1.28** package repository; kubeadm image pull specifies **v1.28.0** | Version declared by the setup playbook |
-| Container runtime | **containerd** installed and configured with systemd cgroups | Docker is also installed by the same playbook |
-| CNI | **Calico v3.26.1** | Installed through the Tigera operator manifest |
-| Frontend Helm chart | **2 replicas** | Value in `smart-meds-frontend/values.yaml` |
-| Frontend Helm resources | **50m CPU / 64Mi memory request**; **200m / 128Mi limit** | Values in the chart actually referenced by the Argo CD Application |
-| Separate deployment manifest | **1 frontend + 1 backend replica** | `smart-meds-deployment.yaml`; each container requests 250m/256Mi and limits 500m/512Mi |
-| HPA settings | **3–10 replicas, 80% CPU target** | Present in a separate root `helm-values.yaml`; no HPA template is present in the checked-in `smart-meds-frontend` chart, so active HPA is **not verified** |
-| Prometheus | **15-day retention / 50Gi PVC request** | Configured in `monitoring-stack.yml` |
-| Loki | **100Gi persistence request** | Configured in `monitoring-stack.yml` |
-| Application persistence | **10Gi / StorageClass `standard`** | Declared in the separate root `helm-values.yaml`; not in the frontend chart values |
-| Monitoring readiness | **~5–10 minutes** | Deployment-guide estimate, not a measured benchmark |
-| Argo CD readiness | **~3–5 minutes** | Deployment-guide estimate, not a measured benchmark |
-
-> **How to read these numbers:** they describe checked-in inventory and configuration, not a live AWS/Kubernetes measurement. The repository contains multiple deployment definitions with different replica and resource settings. The Argo CD Application in `argocd-setup.yml` points to `ansible-k8s/smart-meds-frontend`; that chart currently declares **2 frontend replicas**. The separate `smart-meds-deployment.yaml` declares one frontend and one backend replica. The root `helm-values.yaml` contains an HPA configuration block (3–10 replicas, 80% CPU), but the referenced frontend chart has no HPA template, so do not describe autoscaling as active without verifying the live cluster.
-
-**Not specified in the checked-in infrastructure branch:** EC2 instance families/sizes, per-node vCPU/RAM/disk, actual running replica count, Metrics Server status, Cluster Autoscaler, and live PVC binding/storage consumption. These should remain unpublished until confirmed from AWS and `kubectl`.
-
-**CI/CD and security integration:** the deployment guide describes a GitHub Actions → Docker Hub → Argo CD flow. However, this branch contains no `.github/workflows` pipeline definition, so it is documented workflow intent rather than independently verifiable pipeline configuration here. Trivy, SonarQube, and OWASP ZAP are mentioned in the broader project toolchain, but their integration stages are not demonstrated by the files in this branch.
 <div align="center">
 
-<a href="https://github.com/nhahub/NHA-4-145/tree/ansible-k8s"><img src="https://img.shields.io/badge/Explore_Infrastructure_&_Kubernetes-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Explore infrastructure and Kubernetes branch" /></a>
-<a href="https://github.com/nhahub/NHA-4-145/tree/main"><img src="https://img.shields.io/badge/View_Application_Source-263238?style=for-the-badge&logo=github&logoColor=white" alt="View application source" /></a>
+<a href="https://github.com/nhahub/NHA-4-145/tree/ansible-k8s"><img src="https://img.shields.io/badge/Infrastructure_&_Kubernetes-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Infrastructure and Kubernetes branch" /></a>
+<a href="https://github.com/nhahub/NHA-4-145/tree/main"><img src="https://img.shields.io/badge/Application_Source-263238?style=for-the-badge&logo=github&logoColor=white" alt="Application source branch" /></a>
 
 </div>
-
-<details>
-<summary><b>⌁ Open Smart Meds platform architecture</b></summary>
-
-```mermaid
-flowchart TB
-    subgraph AWS["AWS EC2 Environment"]
-      J["Jenkins Host"]
-      subgraph K8S["Kubernetes Cluster"]
-        CP["Control Plane<br/>kubeadm"]
-        W1["Worker Node 1"]
-        W2["Worker Node 2"]
-        CP --- W1
-        CP --- W2
-        APP["Smart Meds Application<br/>Helm Deployment"]
-        W1 --> APP
-        W2 --> APP
-        subgraph OBS["Monitoring & Logging"]
-          P["Prometheus"]
-          G["Grafana"]
-          L["Loki"]
-          PT["Promtail"]
-          PT --> L
-          P --> G
-          L --> G
-        end
-      end
-    end
-    ANS["Ansible Playbooks"] -. "Provision & configure" .-> CP
-    ANS -.-> W1
-    ANS -.-> W2
-    GH["GitHub: ansible-k8s"] --> ARGO["Argo CD"]
-    ARGO -->|"GitOps sync"| APP
-    J -. "CI / delivery tooling" .-> APP
-```
-
-</details>
-
-*Repository references: [Ansible & Kubernetes branch](https://github.com/nhahub/NHA-4-145/tree/ansible-k8s) · [Application branch](https://github.com/nhahub/NHA-4-145/tree/main). The diagram represents the repository deployment design, not a claim of a currently running production environment.*
 
 ---
 
@@ -284,34 +217,23 @@ Cloud & Platform Engineering
 
 *Illustrative command-line sequence reflecting the tools and workflow used in the Smart Meds project; it is not a live cluster status feed.*
 
-## 📊 GitHub Signal
+## 📊 GitHub Activity
 
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ahmed-Mahmoud-Elsawy-Sabra&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" alt="GitHub profile statistics" />
 <img width="49%" src="https://streak-stats.demolab.com?user=Ahmed-Mahmoud-Elsawy-Sabra&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=C9D1D9&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" alt="GitHub contribution streak" />
 
-<br/><br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmed-Mahmoud-Elsawy-Sabra&bg_color=0D1117&color=22D3EE&line=A78BFA&point=F8FAFC&area=true&hide_border=true" alt="GitHub activity graph" />
-
-<img width="98%" src="https://github-profile-trophy.vercel.app/?username=Ahmed-Mahmoud-Elsawy-Sabra&theme=algolia&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub profile trophies" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Ahmed-Mahmoud-Elsawy-Sabra&style=flat-square&color=22D3EE&label=PROFILE+VIEWS" alt="Profile views" />
-<img src="https://img.shields.io/github/actions/workflow/status/Ahmed-Mahmoud-Elsawy-Sabra/Ahmed-Mahmoud-Elsawy-Sabra/snake.yml?style=flat-square&label=Contribution%20Snake&logo=githubactions" alt="Contribution snake workflow status" />
-
 </div>
 
-## 🐍 Contribution Flow
+## 🐍 406 contributions in the last year
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-Mahmoud-Elsawy-Sabra/Ahmed-Mahmoud-Elsawy-Sabra/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ahmed-Mahmoud-Elsawy-Sabra/Ahmed-Mahmoud-Elsawy-Sabra/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/Ahmed-Mahmoud-Elsawy-Sabra/Ahmed-Mahmoud-Elsawy-Sabra/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Ahmed-Mahmoud-Elsawy-Sabra/Ahmed-Mahmoud-Elsawy-Sabra/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
