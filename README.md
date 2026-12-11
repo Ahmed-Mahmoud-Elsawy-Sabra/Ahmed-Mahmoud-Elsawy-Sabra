@@ -192,6 +192,12 @@ flowchart TB
 
 ## 🔬 Additional Research Specialization: Kubernetes Security
 
+<div align="center">
+
+<img src="assets/kubernetes-security.svg" width="100%" alt="Kubernetes security research focus" />
+
+</div>
+
 My additional research specialization is **Kubernetes Security and Cloud-Native Infrastructure Security**, at the intersection of computer networking, Linux, distributed systems, and cloud infrastructure.
 
 - Kubernetes Network Security and NetworkPolicy enforcement
@@ -215,11 +221,7 @@ My additional research specialization is **Kubernetes Security and Cloud-Native 
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-Infrastructure%20as%20Code-1f6feb?style=for-the-badge" alt="Infrastructure as Code" />
-<img src="https://img.shields.io/badge/02-Configuration%20Automation-8a4fff?style=for-the-badge" alt="Configuration Automation" />
-<img src="https://img.shields.io/badge/03-Container%20Orchestration-326ce5?style=for-the-badge" alt="Container Orchestration" />
-<img src="https://img.shields.io/badge/04-GitOps%20Delivery-ef7b4d?style=for-the-badge" alt="GitOps Delivery" />
-<img src="https://img.shields.io/badge/05-Observability-e6522c?style=for-the-badge" alt="Observability" />
+<img src="assets/platform-workflow.svg" width="100%" alt="Animated platform engineering workflow: Terraform, Ansible, Docker, Kubernetes and Grafana" />
 
 </div>
 
@@ -246,6 +248,16 @@ Cloud & Platform Engineering
 ├── Secure container and cluster operations
 └── Kubernetes network security research
 ```
+
+## 🖥️ Live Engineering Console
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=35D9E8&center=true&vCenter=true&width=850&lines=%24+kubectl+get+nodes;control-plane+%7C+Ready;worker-01+%7C+Ready;worker-02+%7C+Ready;%24+ansible-playbook+site.yml;%24+helm+upgrade+--install+smart-meds+./chart" alt="Animated terminal command sequence" />
+
+</div>
+
+*Illustrative command-line sequence reflecting the tools and workflow used in the Smart Meds project; it is not a live cluster status feed.*
 
 ## 📊 GitHub Signal
 
