@@ -6,7 +6,7 @@
  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#9be8e3" stroke-opacity=".07"/></pattern>
  <radialGradient id="halo"><stop stop-color="#35d9e8" stop-opacity=".2"/><stop offset="1" stop-color="#35d9e8" stop-opacity="0"/></radialGradient>
 </defs>
-<style>@keyframes dash{to{stroke-dashoffset:-180}}@keyframes pulse{50%{opacity:.35}}.path{stroke-dasharray:8 12;animation:dash 10s linear infinite}.dot{animation:pulse 2.5s ease-in-out infinite}</style>
+
 <rect width="1200" height="280" rx="24" fill="url(#bg)"/><rect width="1200" height="280" rx="24" fill="url(#grid)"/><circle cx="990" cy="140" r="250" fill="url(#halo)"/>
 <text x="64" y="58" fill="#a3ff5f" font-family="monospace" font-size="15" letter-spacing="4">CLOUD • AUTOMATION • SECURITY</text>
 <text x="60" y="132" fill="#f3fbff" font-family="Arial,sans-serif" font-size="58" font-weight="700">Ahmed Elsawy</text>
@@ -14,10 +14,10 @@
 <text x="64" y="199" fill="#c5d8df" font-family="Arial,sans-serif" font-size="27">DevOps Engineer / DevSecOps</text>
 <text x="64" y="237" fill="#83a5b0" font-family="monospace" font-size="15">BUILD · AUTOMATE · SECURE · OBSERVE</text>
 <g transform="translate(790 30)" fill="none" stroke="url(#neon)" stroke-width="2">
- <rect x="90" y="0" width="180" height="42" rx="10"/><path d="M180 42v28H45v27m135-27h135v27" class="path"/>
+ <rect x="90" y="0" width="180" height="42" rx="10"/><path d="M180 42v28H45v27m135-27h135v27"/>
  <rect x="0" y="97" width="90" height="48" rx="10"/><rect x="135" y="97" width="90" height="48" rx="10"/><rect x="270" y="97" width="90" height="48" rx="10"/>
  <path d="M45 145v28h135m-45-28v28m135-28v28h-90" opacity=".6"/><rect x="90" y="173" width="180" height="38" rx="9"/>
 </g>
 <g font-family="Arial,sans-serif" fill="#eaf5f7" font-size="12" text-anchor="middle"><text x="970" y="57">Automation</text><text x="835" y="157">Control</text><text x="925" y="157">Worker 01</text><text x="1060" y="157">Worker 02</text><text x="970" y="197">Observability</text></g>
-<g fill="#a3ff5f"><circle class="dot" cx="835" cy="126" r="4"/><circle class="dot" cx="925" cy="126" r="4"/><circle class="dot" cx="1060" cy="126" r="4"/></g>
+<g fill="#a3ff5f"><circle cx="835" cy="126" r="4"/><circle cx="925" cy="126" r="4"/><circle cx="1060" cy="126" r="4"/></g>
 </svg>
