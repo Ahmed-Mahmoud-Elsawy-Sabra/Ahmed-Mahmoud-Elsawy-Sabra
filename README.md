@@ -100,19 +100,27 @@ A lightweight Bash-based monitoring utility for tracking essential Linux host re
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 Smart Meds — Cloud & DevOps Capstone
+### 🏥 Smart Meds — Cloud Infrastructure & DevOps
 
-A chronic-disease medication distribution platform where patients can check medication availability and reserve appointments. The application includes account access, patient profiles, hospital/medicine lookup, appointment booking, and appointment history.
+A chronic-disease medication distribution platform. The application repository contains the patient-facing web interface, while the infrastructure and deployment implementation is maintained in the **`ansible-k8s` branch**.
 
-**My responsibility — Cloud & DevOps**
-- Took ownership of the cloud environment and Kubernetes deployment work.
-- Handled Ansible-based server/configuration automation.
-- Set up and installed the supporting DevOps toolchain across the project.
-- Worked across container orchestration, deployment, monitoring, logging, and security tooling.
+**My responsibility — Cloud, Ansible & Kubernetes**
+- Worked on the AWS EC2-based environment for a Kubernetes cluster with a control-plane node and two worker nodes, plus a Jenkins host defined in the Ansible inventory.
+- Owned Ansible automation for host preparation and Kubernetes cluster provisioning: system packages, kernel modules, sysctl, swap, SELinux, firewall configuration, container runtime setup, kubeadm initialization, worker joining, and Calico networking.
+- Set up the Kubernetes platform and deployment workflow using Helm and Argo CD.
+- Automated the deployment of the Smart Meds application and supporting platform services.
+- Installed and configured the monitoring and logging stack: Prometheus, Grafana, Loki, and Promtail.
+- Worked with the project’s CI/CD and security-tooling ecosystem.
 
-**Project toolchain:** Docker · Kubernetes · Helm · Argo CD · Terraform · Ansible · GitHub Actions · Prometheus · Grafana · ELK · SonarQube · Trivy · OWASP ZAP
+**Infrastructure & platform stack:** AWS EC2 · Linux · Ansible · Docker · containerd · Kubernetes (kubeadm) · Calico · Helm · Argo CD · Prometheus · Grafana · Loki · Promtail
 
-**Code:** [Smart Meds application repository](https://github.com/nhahub/NHA-4-145) · *The public repository currently exposes the application-side HTML/CSS/JavaScript; the DevOps/cloud work is described here separately from that frontend code.*
+**Application delivery & security toolchain:** GitHub Actions · Jenkins · SonarQube · Trivy · OWASP ZAP
+
+**Explore the project**
+- [Ansible & Kubernetes infrastructure branch](https://github.com/nhahub/NHA-4-145/tree/ansible-k8s) — playbooks, inventory, Helm chart, deployment manifests, and deployment guide.
+- [Application branch](https://github.com/nhahub/NHA-4-145/tree/main) — frontend application code.
+
+*The README describes the configuration and automation represented in the repository; it does not claim that every component is currently running in a live production environment.*
 
 </td>
 <td width="50%" valign="top">
