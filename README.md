@@ -1,101 +1,29 @@
-<!-- Profile README — Ahmed Elsawy | Cloud, DevOps & DevSecOps -->
-
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Ahmed Elsawy — DevOps and DevSecOps" width="100%" />
+<img src="assets/profile-banner.svg" alt="Ahmed Elsawy — DevOps Engineer / DevSecOps" width="100%" />
 
-<img src="assets/engineering-focus.svg" alt="Cloud Infrastructure, DevOps Engineering, DevSecOps and Kubernetes Security research" width="100%" />
+<br/>
 
 <a href="https://www.linkedin.com/in/ahmed-mahmoud-elsawy-b37b31263/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:ahmedmahmoudelsawysabra@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/Ahmed-Mahmoud-Elsawy-Sabra"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://drive.google.com/file/d/1QH49ej36xA4Ak6VbkttR3r14etbtS4Zg/view"><img src="https://img.shields.io/badge/Resume-2563EB?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
 
-<p><strong>Cloud Infrastructure · DevOps Engineering · DevSecOps</strong></p>
-<p>Kubernetes · Ansible · Jenkins · GitOps · Observability</p>
+**DevOps Engineer · Cloud Infrastructure · DevSecOps**
+
+Kubernetes · Ansible · Jenkins · AWS · Observability
 
 </div>
 
-<br/>
+## About
 
-```bash
-ahmed@platform:~$ ./profile --status
+I focus on building and operating cloud infrastructure, automating Linux environments, and deploying containerized applications. My work combines infrastructure automation, Kubernetes, delivery tooling, and system observability.
 
-role        = "DevOps Engineer"
-focus       = ["Cloud Infrastructure", "Automation", "Kubernetes", "DevSecOps"]
-strength    = "Infrastructure automation and cloud-native platforms"
-research    = "Kubernetes Security"
-philosophy  = "Automate the repeatable. Secure the critical. Observe the system."
-```
+## Core Technologies
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/FOCUS-Cloud%20%7C%20DevOps%20%7C%20DevSecOps-0d1117?style=for-the-badge&labelColor=12313a" alt="Engineering focus" />
-<img src="https://img.shields.io/badge/FLAGSHIP_PROJECT-Smart%20Meds-a3ff5f?style=for-the-badge&labelColor=12313a" alt="Flagship project Smart Meds" />
-<img src="https://img.shields.io/badge/RESEARCH-Kubernetes%20Security-35d9e8?style=for-the-badge&labelColor=12313a" alt="Kubernetes Security research" />
-
-</div>
-
-## ⚡ Engineering Identity
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ☁️ Cloud Infrastructure
-
-Building and configuring Linux-based cloud environments, with attention to repeatability, network foundations, and operational reliability.
-
-`AWS` · `Linux` · `Terraform` · `Bash`
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ Container Platforms
-
-Working with containerized workloads and Kubernetes cluster setup, configuration, and application deployment.
-
-`Docker` · `Kubernetes` · `kubeadm` · `Helm`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔁 Automation & GitOps
-
-Automating host configuration and deployment workflows, and managing Kubernetes application delivery declaratively.
-
-`Ansible` · `Jenkins` · `Argo CD`
-
-</td>
-<td width="50%" valign="top">
-
-### 📡 Observability & DevSecOps
-
-Setting up monitoring, logging, and security tooling as part of the application delivery environment.
-
-`Prometheus` · `Grafana` · `Loki` · `Trivy` · `OWASP ZAP`
-
-</td>
-</tr>
-</table>
-
-## 🧬 Platform DNA
-
-<div align="center">
-
-### Cloud & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=aws,terraform,linux,bash,python&theme=dark" alt="AWS, Terraform, Linux, Bash and Python" />
-
-### Containers, Delivery & GitOps
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,ansible,jenkins,git,github&theme=dark" alt="Docker, Kubernetes, Ansible, Jenkins, Git and GitHub" />
-
-### Applications, Data & Tooling
-
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,nginx,vscode&theme=dark" alt="Java, Spring, PostgreSQL, Nginx and VS Code" />
+<img src="https://skillicons.dev/icons?i=aws,linux,bash,terraform,python,docker,kubernetes,ansible,jenkins,git&theme=dark" alt="AWS, Linux, Bash, Terraform, Python, Docker, Kubernetes, Ansible, Jenkins and Git" />
 
 <br/><br/>
 
@@ -105,124 +33,43 @@ Setting up monitoring, logging, and security tooling as part of the application 
 <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
 <img src="https://img.shields.io/badge/Loki-F5A800?style=flat-square&logo=grafana&logoColor=111111" alt="Loki" />
 <img src="https://img.shields.io/badge/Promtail-F5A800?style=flat-square&logo=grafana&logoColor=111111" alt="Promtail" />
-<img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white" alt="Trivy" />
-<img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white" alt="OWASP ZAP" />
-<img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" alt="SonarQube" />
-<img src="https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white" alt="Traefik" />
-<img src="https://img.shields.io/badge/Alertmanager-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Alertmanager" />
 
 </div>
 
-*These icons represent technologies used across my projects and engineering work; they do not imply equal depth of expertise in every tool.*
+## Featured Project
 
----
-
-## 🚀 Featured Engineering Work
-
-### 🏥 Smart Meds — Cloud Infrastructure & DevOps
+### Smart Meds — Cloud Infrastructure & DevOps
 
 <div align="center">
 <a href="https://github.com/nhahub/NHA-4-145/tree/ansible-k8s">
-<img src="assets/smart-meds.svg" alt="Smart Meds — Cloud Infrastructure, Kubernetes and DevOps" width="100%" />
+<img src="assets/smart-meds.svg" alt="Smart Meds — AWS, Ansible, Kubernetes and Observability" width="100%" />
 </a>
 </div>
 
-A chronic-disease medication management platform. I focused on the **cloud infrastructure and DevOps layer**: preparing AWS/Linux hosts, automating configuration with Ansible, provisioning a kubeadm Kubernetes cluster, and setting up application delivery and observability.
+A chronic-disease medication management platform. I worked on its **cloud infrastructure and DevOps environment**, including:
 
-**My engineering work**
-- Automated Linux host preparation and configuration using **Ansible**.
-- Provisioned a **3-node Kubernetes cluster** on AWS EC2 (1 control plane, 2 workers) and configured **Calico CNI**.
-- Installed and configured the container runtime, Kubernetes components, and supporting infrastructure.
-- Configured **Helm and Argo CD** for Kubernetes application delivery.
-- Set up **Prometheus, Grafana, Loki, and Promtail** for metrics, dashboards, and centralized logging.
+- Preparing and configuring AWS/Linux hosts with **Ansible**.
+- Setting up a **3-node Kubernetes cluster** on AWS EC2 using **kubeadm** and **Calico**.
+- Configuring container runtime and Kubernetes components.
+- Working with **Helm** and **Argo CD** for application deployment.
+- Setting up **Prometheus, Grafana, Loki, and Promtail** for monitoring and centralized logging.
 
-**Core stack:** AWS EC2 · Linux · Ansible · Docker · containerd · Kubernetes · kubeadm · Calico · Helm · Argo CD · Prometheus · Grafana · Loki · Promtail
-
-**Repository configuration snapshot:** Kubernetes **v1.28**; frontend Helm chart configured for **2 replicas**. These are checked-in configuration values, not claims about live production capacity or measured performance. The repository also contains separate deployment definitions, so replica settings differ by manifest.
+**Stack:** AWS EC2 · Linux · Ansible · Docker · containerd · Kubernetes · kubeadm · Calico · Helm · Argo CD · Prometheus · Grafana · Loki · Promtail
 
 <div align="center">
 
-<a href="https://github.com/nhahub/NHA-4-145/tree/ansible-k8s"><img src="https://img.shields.io/badge/Infrastructure_&_Kubernetes-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Infrastructure and Kubernetes branch" /></a>
-<a href="https://github.com/nhahub/NHA-4-145/tree/main"><img src="https://img.shields.io/badge/Application_Source-263238?style=for-the-badge&logo=github&logoColor=white" alt="Application source branch" /></a>
+<a href="https://github.com/nhahub/NHA-4-145/tree/ansible-k8s"><img src="https://img.shields.io/badge/Infrastructure_&_Kubernetes-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Smart Meds infrastructure repository" /></a>
+<a href="https://github.com/nhahub/NHA-4-145/tree/main"><img src="https://img.shields.io/badge/Application_Source-263238?style=for-the-badge&logo=github&logoColor=white" alt="Smart Meds application source" /></a>
 
 </div>
 
----
+## Additional Research Focus — Kubernetes Security
 
-## 🔬 Additional Research Specialization: Kubernetes Security
+My additional research focus is **Kubernetes and cloud-native security**, particularly network security, workload isolation, and observability.
 
-<div align="center">
+Areas of interest include Kubernetes NetworkPolicies, Cilium/eBPF, Hubble, container security, and cloud-native threat detection.
 
-<img src="assets/kubernetes-security.svg" alt="Kubernetes security research focus" width="100%" />
-
-</div>
-
-My additional research specialization is **Kubernetes Security and Cloud-Native Infrastructure Security**, at the intersection of computer networking, Linux, distributed systems, and cloud infrastructure.
-
-- Kubernetes Network Security and NetworkPolicy enforcement
-- Cilium and eBPF-based network security
-- Hubble network observability and traffic analysis
-- Kubernetes Zero Trust, micro-segmentation, and workload isolation
-- Container and Kubernetes runtime security
-- Cloud-native threat detection and monitoring
-- Kubernetes security posture and misconfiguration analysis
-- Performance and security benchmarking of Kubernetes networking solutions
-
-**Research technologies:** Kubernetes · Cilium · eBPF · Hubble · Falco · Kyverno · Trivy · Prometheus · Grafana · Linux Security · Network Policies
-
-**Objective:** Develop reproducible, experimentally evaluated research projects in Kubernetes and Cloud-Native Security.
-
-*This section describes my research specialization and exploration; it does not claim every listed tool is already implemented or mastered.*
-
----
-
-## 🧪 Platform Workflow
-
-<div align="center">
-
-<img src="assets/platform-workflow.svg" alt="Platform engineering workflow: Terraform, Ansible, Docker, Kubernetes and Grafana" width="100%" />
-
-</div>
-
-<details>
-<summary><b>⌘ My engineering loop</b></summary>
-
-```text
-PLAN  ->  PROVISION  ->  CONFIGURE  ->  DEPLOY  ->  OBSERVE
-  ^                                                   |
-  |_________________ IMPROVE & SECURE ________________|
-```
-
-</details>
-
-## 🛰️ What I Am Building Toward
-
-```text
-Cloud & Platform Engineering
-├── Reproducible cloud infrastructure
-├── Kubernetes cluster operations
-├── Ansible automation and configuration management
-├── GitOps-based application delivery
-├── Monitoring, logging, and alerting
-├── Secure container and cluster operations
-└── Kubernetes network security research
-```
-
-## 🖥️ Live Engineering Console
-
-<div align="center">
-
-```bash
-ansible-playbook site.yml
-kubectl get nodes
-helm upgrade --install smart-meds ./chart
-```
-
-</div>
-
-*Illustrative command-line sequence reflecting the tools and workflow used in the Smart Meds project; it is not a live cluster status feed.*
-
-## 📊 GitHub Activity
+## GitHub Activity
 
 <div align="center">
 
@@ -233,26 +80,11 @@ helm upgrade --install smart-meds ./chart
 
 ---
 
-## 🤝 Let’s Build Reliable Systems
-
 <div align="center">
 
-I am interested in **DevOps, Cloud Infrastructure, Platform Engineering, and DevSecOps**.
-
-<br/>
+**Interested in DevOps, Cloud Infrastructure, Platform Engineering, and DevSecOps.**
 
 <a href="https://www.linkedin.com/in/ahmed-mahmoud-elsawy-b37b31263/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 <a href="https://github.com/Ahmed-Mahmoud-Elsawy-Sabra?tab=repositories"><img src="https://img.shields.io/badge/Explore_My_Repositories-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-
-<br/><br/>
-
-<sub>Cloud infrastructure · Containers · Automation · GitOps · Observability</sub>
-
-</div>
-
-
-<div align="center">
-
-<p><sub>Cloud infrastructure · Containers · Automation · GitOps · Observability</sub></p>
 
 </div>
