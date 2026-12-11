@@ -1,1 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t d"><title id="t">Kubernetes infrastructure topology</title><desc id="d">Animated conceptual flow from infrastructure automation to Kubernetes control plane and worker nodes, with observability.</desc><defs><linearGradient id="b"><stop stop-color="#071521"/><stop offset="1" stop-color="#142f3b"/></linearGradient><linearGradient id="g"><stop stop-color="#a3ff5f"/><stop offset="1" stop-color="#35d9e8"/></linearGradient></defs><style>.dash{stroke-dasharray:8 9;animation:move 2s linear infinite}@keyframes move{to{stroke-dashoffset:-34}}.beat{animation:beat 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes beat{50%{opacity:.45;transform:scale(1.5)}}@media(prefers-reduced-motion:reduce){.dash,.beat{animation:none}}</style><rect width="1200" height="330" rx="22" fill="url(#b)"/><text x="42" y="42" fill="#a3ff5f" font-family="monospace" font-size="13" letter-spacing="3">CLOUD-NATIVE DELIVERY FLOW</text><g font-family="Arial" text-anchor="middle"><g fill="#102b38" stroke="#35d9e8" stroke-width="2"><rect x="45" y="118" width="190" height="86" rx="15"/><rect x="300" y="118" width="220" height="86" rx="15"/><rect x="585" y="82" width="220" height="86" rx="15"/><rect x="585" y="190" width="220" height="86" rx="15"/><rect x="890" y="118" width="260" height="86" rx="15"/></g><g fill="#f2fbff" font-size="20" font-weight="700"><text x="140" y="154">Automation</text><text x="140" y="180" font-size="13" font-weight="400" fill="#a9c4ce">Ansible · Terraform</text><text x="410" y="154">Cloud / AWS</text><text x="410" y="180" font-size="13" font-weight="400" fill="#a9c4ce">EC2 · Linux · Networking</text><text x="695" y="118">Control Plane</text><text x="695" y="145" font-size="13" font-weight="400" fill="#a9c4ce">API · Scheduler · etcd</text><text x="695" y="226">Worker Nodes</text><text x="695" y="253" font-size="13" font-weight="400" fill="#a9c4ce">Workloads · Services</text><text x="1020" y="154">Observability</text><text x="1020" y="180" font-size="13" font-weight="400" fill="#a9c4ce">Prometheus · Grafana · Loki</text></g></g><g fill="none" stroke="url(#g)" stroke-width="3"><path class="dash" d="M235 161H300M520 161H550V125H585M550 161V233H585M805 125H845V161H890M805 233H845V161"/></g><g fill="#a3ff5f"><circle class="beat" cx="267" cy="161" r="5"/><circle class="beat" cx="550" cy="161" r="5"/><circle class="beat" cx="845" cy="161" r="5"/></g><text x="600" y="308" fill="#91aeb9" font-family="monospace" font-size="12" text-anchor="middle">Conceptual architecture illustration — not a live cluster view</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="t d">
+<title id="t">Kubernetes traffic, three-worker cluster and DevOps delivery architecture</title>
+<desc id="d">Conceptual architecture showing a Jenkins delivery pipeline, security scanning, client traffic through ingress and services to three Kubernetes worker nodes, plus observability.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#071521"/><stop offset="1" stop-color="#142f3b"/></linearGradient><linearGradient id="flow"><stop stop-color="#a3ff5f"/><stop offset="1" stop-color="#35d9e8"/></linearGradient></defs>
+<style>
+.dash{stroke-dasharray:8 8;animation:flow 1.8s linear infinite}.pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes flow{to{stroke-dashoffset:-32}}@keyframes pulse{50%{opacity:.35;transform:scale(1.5)}}@media(prefers-reduced-motion:reduce){.dash,.pulse{animation:none}}
+</style>
+<rect width="1200" height="500" rx="22" fill="url(#bg)"/>
+<text x="36" y="34" fill="#a3ff5f" font-family="monospace" font-size="12" letter-spacing="2">CLOUD-NATIVE DELIVERY &amp; RUNTIME</text>
+<!-- delivery lane -->
+<text x="36" y="65" fill="#9bb6c0" font-family="monospace" font-size="11">01 / DEVOPS DELIVERY PIPELINE</text>
+<g font-family="Arial" text-anchor="middle">
+<g fill="#102b38" stroke="#35d9e8" stroke-width="1.5">
+<rect x="36" y="78" width="145" height="58" rx="11"/><rect x="215" y="78" width="145" height="58" rx="11"/><rect x="394" y="78" width="145" height="58" rx="11"/><rect x="573" y="78" width="170" height="58" rx="11"/><rect x="777" y="78" width="170" height="58" rx="11"/><rect x="981" y="78" width="183" height="58" rx="11"/>
+</g>
+<g fill="#f3fbff" font-size="16" font-weight="700"><text x="108" y="113">Git</text><text x="287" y="113">Jenkins</text><text x="466" y="113">Build · Docker</text><text x="658" y="113">Security Scan</text><text x="862" y="113">Helm · Argo CD</text><text x="1072" y="113">Kubernetes</text></g>
+<g fill="#a9c4ce" font-size="10"><text x="658" y="127">Trivy · SonarQube · ZAP</text></g>
+</g>
+<g fill="none" stroke="url(#flow)" stroke-width="2.5"><path class="dash" d="M181 107H215M360 107H394M539 107H573M743 107H777M947 107H981"/></g>
+<!-- cluster -->
+<text x="36" y="174" fill="#9bb6c0" font-family="monospace" font-size="11">02 / RUNTIME TRAFFIC FLOW</text>
+<g font-family="Arial" text-anchor="middle">
+<g fill="#102b38" stroke="#35d9e8" stroke-width="1.5">
+<rect x="36" y="194" width="130" height="65" rx="11"/><rect x="205" y="194" width="170" height="65" rx="11"/><rect x="414" y="194" width="170" height="65" rx="11"/>
+</g>
+<g fill="#f3fbff" font-size="17" font-weight="700"><text x="101" y="222">Users</text><text x="101" y="243" fill="#a9c4ce" font-size="11" font-weight="400">HTTP / HTTPS</text><text x="290" y="222">Load Balancer</text><text x="290" y="243" fill="#a9c4ce" font-size="11" font-weight="400">Nginx / Ingress</text><text x="499" y="222">K8s Service</text><text x="499" y="243" fill="#a9c4ce" font-size="11" font-weight="400">Service routing</text></g>
+</g>
+<g fill="none" stroke="url(#flow)" stroke-width="3"><path class="dash" d="M166 226H205M375 226H414M584 226H620V320H650"/></g>
+<circle class="pulse" cx="188" cy="226" r="5" fill="#a3ff5f"/><circle class="pulse" cx="395" cy="226" r="5" fill="#a3ff5f"/>
+<!-- control plane -->
+<rect x="650" y="174" width="514" height="67" rx="12" fill="#102b38" stroke="#a3ff5f" stroke-width="1.5"/>
+<text x="907" y="201" fill="#a3ff5f" font-family="Arial" font-size="17" font-weight="700" text-anchor="middle">Kubernetes Control Plane</text>
+<text x="907" y="222" fill="#b9cbd2" font-family="Arial" font-size="12" text-anchor="middle">API Server · Scheduler · Controller Manager · etcd</text>
+<path d="M907 241V267" stroke="#35d9e8" stroke-width="2" stroke-dasharray="5 6"/>
+<!-- three workers -->
+<text x="36" y="292" fill="#9bb6c0" font-family="monospace" font-size="11">03 / THREE WORKER NODES · APPLICATION WORKLOADS</text>
+<g font-family="Arial" text-anchor="middle">
+<g fill="#102b38" stroke="#35d9e8" stroke-width="1.5"><rect x="36" y="310" width="330" height="91" rx="12"/><rect x="435" y="310" width="330" height="91" rx="12"/><rect x="834" y="310" width="330" height="91" rx="12"/></g>
+<g fill="#f3fbff" font-size="17" font-weight="700"><text x="201" y="339">Worker Node 01</text><text x="600" y="339">Worker Node 02</text><text x="999" y="339">Worker Node 03</text></g>
+<g fill="#a9c4ce" font-size="12"><text x="201" y="363">Frontend / Backend Pods</text><text x="600" y="363">Frontend / Backend Pods</text><text x="999" y="363">Application Pods</text><text x="201" y="383">Container Runtime · CNI</text><text x="600" y="383">Container Runtime · CNI</text><text x="999" y="383">Container Runtime · CNI</text></g>
+</g>
+<g fill="none" stroke="#a3ff5f" stroke-width="2" stroke-dasharray="5 6"><path d="M907 267V281H201V310M907 281H600V310M907 281H999V310"/></g>
+<!-- security and observability footer -->
+<rect x="36" y="426" width="548" height="48" rx="10" fill="#102b38" stroke="#a3ff5f"/>
+<text x="52" y="446" fill="#a3ff5f" font-family="monospace" font-size="10">SECURITY TOOLING</text><text x="52" y="463" fill="#f3fbff" font-family="Arial" font-size="14">Trivy · SonarQube · OWASP ZAP</text>
+<rect x="616" y="426" width="548" height="48" rx="10" fill="#102b38" stroke="#35d9e8"/>
+<text x="632" y="446" fill="#35d9e8" font-family="monospace" font-size="10">OBSERVABILITY</text><text x="632" y="463" fill="#f3fbff" font-family="Arial" font-size="14">Prometheus · Grafana · Loki · Promtail</text>
+<text x="600" y="491" fill="#829eaa" font-family="monospace" font-size="9" text-anchor="middle">Conceptual reference architecture — not a live topology or proof that every listed tool is deployed in this cluster.</text>
+</svg>
