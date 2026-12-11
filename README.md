@@ -11,7 +11,8 @@
 <a href="https://github.com/Ahmed-Mahmoud-Elsawy-Sabra"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://drive.google.com/file/d/1QH49ej36xA4Ak6VbkttR3r14etbtS4Zg/view"><img src="https://img.shields.io/badge/Resume-2563EB?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2400&pause=700&color=A3FF5F&center=true&vCenter=true&width=860&lines=DevOps+Engineer+%7C+Cloud+Infrastructure;Automate+%E2%80%A2+Deploy+%E2%80%A2+Observe+%E2%80%A2+Secure;Kubernetes+%7C+Ansible+%7C+GitOps;Additional+Research%3A+Kubernetes+Security" alt="Animated engineering roles" />
+<p><strong>Cloud Infrastructure · DevOps Engineering · DevSecOps</strong></p>
+<p>Kubernetes · Ansible · Jenkins · GitOps · Observability</p>
 
 </div>
 
@@ -65,7 +66,7 @@ Working with containerized workloads and Kubernetes cluster setup, configuration
 
 Automating host configuration and deployment workflows, and managing Kubernetes application delivery declaratively.
 
-`Ansible` · `Jenkins` · `GitHub Actions` · `Argo CD`
+`Ansible` · `Jenkins` · `Argo CD`
 
 </td>
 <td width="50%" valign="top">
@@ -90,7 +91,7 @@ Setting up monitoring, logging, and security tooling as part of the application 
 
 ### Containers, Delivery & GitOps
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,ansible,jenkins,githubactions,git,github&theme=dark" alt="Docker, Kubernetes, Ansible, Jenkins, GitHub Actions, Git and GitHub" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,ansible,jenkins,git,github&theme=dark" alt="Docker, Kubernetes, Ansible, Jenkins, Git and GitHub" />
 
 ### Applications, Data & Tooling
 
@@ -179,7 +180,7 @@ My additional research specialization is **Kubernetes Security and Cloud-Native 
 
 <div align="center">
 
-<img src="assets/platform-workflow.svg" alt="Animated platform engineering workflow: Terraform, Ansible, Docker, Kubernetes and Grafana" width="100%" />
+<img src="assets/platform-workflow.svg" alt="Platform engineering workflow: Terraform, Ansible, Docker, Kubernetes and Grafana" width="100%" />
 
 </div>
 
@@ -211,7 +212,11 @@ Cloud & Platform Engineering
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=35D9E8&center=true&vCenter=true&width=850&lines=%24+kubectl+get+nodes;control-plane+%7C+Ready;worker-01+%7C+Ready;worker-02+%7C+Ready;%24+ansible-playbook+site.yml;%24+helm+upgrade+--install+smart-meds+./chart" alt="Animated terminal command sequence" />
+```bash
+ansible-playbook site.yml
+kubectl get nodes
+helm upgrade --install smart-meds ./chart
+```
 
 </div>
 
@@ -223,18 +228,6 @@ Cloud & Platform Engineering
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ahmed-Mahmoud-Elsawy-Sabra&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" alt="GitHub profile statistics" />
 <img width="49%" src="https://streak-stats.demolab.com?user=Ahmed-Mahmoud-Elsawy-Sabra&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=C9D1D9&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" alt="GitHub contribution streak" />
-
-</div>
-
-## 🐍 406 contributions in the last year
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-Mahmoud-Elsawy-Sabra/Ahmed-Mahmoud-Elsawy-Sabra/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ahmed-Mahmoud-Elsawy-Sabra/Ahmed-Mahmoud-Elsawy-Sabra/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Ahmed-Mahmoud-Elsawy-Sabra/Ahmed-Mahmoud-Elsawy-Sabra/output/github-contribution-grid-snake.svg" />
-</picture>
 
 </div>
 
@@ -260,6 +253,6 @@ I am interested in **DevOps, Cloud Infrastructure, Platform Engineering, and Dev
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1724,100:35D9E8&height=120&section=footer" alt="Animated cyan footer wave" />
+<p><sub>Cloud infrastructure · Containers · Automation · GitOps · Observability</sub></p>
 
 </div>
