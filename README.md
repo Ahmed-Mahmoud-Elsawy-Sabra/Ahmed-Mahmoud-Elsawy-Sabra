@@ -38,31 +38,105 @@ approach: Build it | Automate it | Secure it | Observe it
 
 **Cloud & Infrastructure**
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,terraform,linux,bash,python&theme=dark" alt="Cloud and infrastructure technologies" />
+<img src="https://skillicons.dev/icons?i=aws,terraform,linux,bash,python&theme=dark" alt="AWS, Terraform, Linux, Bash and Python" />
 
 **Containers, Delivery & GitOps**
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,ansible,jenkins,githubactions,git,github&theme=dark" alt="Containers and delivery technologies" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,ansible,jenkins,githubactions,git,github&theme=dark" alt="Docker, Kubernetes, Ansible, Jenkins, GitHub Actions, Git and GitHub" />
 
-**Observability, Security & Tooling**
+**Applications, Data & Engineering Tools**
 
-<img src="https://skillicons.dev/icons?i=prometheus,grafana,nginx,vscode&theme=dark" alt="Observability and engineering tools" />
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,nginx,vscode&theme=dark" alt="Java, Spring, PostgreSQL, Nginx and VS Code" />
+
+**Observability & Platform Tooling**
 
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Loki](https://img.shields.io/badge/Loki-F5A800?style=flat-square&logo=grafana&logoColor=111111)
+![Promtail](https://img.shields.io/badge/Promtail-F5A800?style=flat-square&logo=grafana&logoColor=111111)
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white)
 ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white)
-![ELK Stack](https://img.shields.io/badge/ELK_Stack-005571?style=flat-square&logo=elastic&logoColor=white)
-![Alertmanager](https://img.shields.io/badge/Alertmanager-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
 ![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
+![Alertmanager](https://img.shields.io/badge/Alertmanager-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 
 </div>
+
+*The icons and badges represent tools used across my engineering work and project environments; they do not imply equal depth of expertise in every tool.*
 
 ---
 
 ## 🚀 Featured Engineering Work
 
-<table>
+The projects below highlight infrastructure automation, Linux operations, and backend engineering.
+
+## 🏥 Featured Project: Smart Meds — Cloud Infrastructure & DevOps
+
+A chronic-disease medication distribution platform. The application source is in the `main` branch; the infrastructure automation and Kubernetes deployment work is maintained separately in `ansible-k8s`.
+
+<blockquote>
+<strong>My contribution — Cloud, Ansible & Kubernetes</strong>
+
+- Worked on the AWS EC2 environment described by the Ansible inventory: one Kubernetes control-plane node, two worker nodes, and a separate Jenkins host.
+- Built and maintained Ansible automation for Linux host preparation, package installation, kernel modules, sysctl, swap, SELinux, firewall rules, and container-runtime configuration.
+- Automated Kubernetes cluster provisioning with kubeadm, worker-node joining, and Calico CNI installation.
+- Set up the platform deployment path with Helm and Argo CD, including an Argo CD Application tracking the `ansible-k8s` branch.
+- Installed and configured the observability and logging stack using Prometheus, Grafana, Loki, and Promtail.
+- Contributed to the broader CI/CD and security-tooling setup around the application.
+</blockquote>
+
+**Infrastructure & platform:** AWS EC2 · Linux · Ansible · Docker · containerd · Kubernetes · kubeadm · Calico · Helm · Argo CD
+
+**Observability & security toolchain:** Prometheus · Grafana · Loki · Promtail · Jenkins · GitHub Actions · SonarQube · Trivy · OWASP ZAP
+
+<div align="center">
+
+<a href="https://github.com/nhahub/NHA-4-145/tree/ansible-k8s"><img src="https://img.shields.io/badge/Infrastructure_&_Kubernetes-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Infrastructure and Kubernetes branch" /></a>
+<a href="https://github.com/nhahub/NHA-4-145/tree/main"><img src="https://img.shields.io/badge/Application_Source-263238?style=for-the-badge&logo=github&logoColor=white" alt="Application source branch" /></a>
+
+</div>
+
+<details>
+<summary><strong>⌁ Smart Meds deployment architecture</strong></summary>
+
+```mermaid
+flowchart TB
+    subgraph AWS["AWS EC2 Environment"]
+      J["Jenkins Host"]
+      subgraph K8S["Kubernetes Cluster"]
+        CP["Control Plane<br/>kubeadm"]
+        W1["Worker Node 1"]
+        W2["Worker Node 2"]
+        CP --- W1
+        CP --- W2
+        APP["Smart Meds Frontend<br/>Helm Chart"]
+        W1 --> APP
+        W2 --> APP
+        subgraph OBS["Observability"]
+          P["Prometheus"]
+          G["Grafana"]
+          L["Loki"]
+          PT["Promtail"]
+          PT --> L
+          P --> G
+          L --> G
+        end
+      end
+    end
+    ANS["Ansible Playbooks"] -. "Provision & configure" .-> CP
+    ANS -.-> W1
+    ANS -.-> W2
+    ARGO["Argo CD"] -->|"GitOps sync"| APP
+    GH["GitHub: ansible-k8s branch"] --> ARGO
+    J -. "CI / delivery tooling" .-> APP
+```
+
+</details>
+
+*Repository evidence: the Ansible inventory, Kubernetes setup playbook, Argo CD setup, monitoring playbook, Helm chart, and deployment guide. This describes the configuration in source control, not a claim that the environment is currently running in production.*
+
 <tr>
 <td width="50%" valign="top">
 
