@@ -1,49 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="t d">
-<title id="t">Ahmed Elsawy — DevOps Engineer</title>
-<desc id="d">Cloud infrastructure and DevOps banner with an animated Kubernetes topology illustration.</desc>
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071521"/><stop offset=".55" stop-color="#102b35"/><stop offset="1" stop-color="#07111d"/></linearGradient>
- <linearGradient id="neon"><stop stop-color="#a3ff5f"/><stop offset="1" stop-color="#35d9e8"/></linearGradient>
- <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#9be8e3" stroke-opacity=".07"/></pattern>
- <radialGradient id="halo"><stop stop-color="#35d9e8" stop-opacity=".2"/><stop offset="1" stop-color="#35d9e8" stop-opacity="0"/></radialGradient>
-</defs>
-<style>
-.halo { transform-origin: 990px 140px; animation: breathe 6s ease-in-out infinite; }
-@keyframes breathe { 0%,100% { transform: scale(1); opacity: .9; } 50% { transform: scale(1.06); opacity: 1; } }
-.flow { stroke-dasharray: 6 8; animation: flow 1.6s linear infinite; }
-@keyframes flow { to { stroke-dashoffset: -28; } }
-.pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-in-out infinite; }
-.pulse.d2 { animation-delay: .8s; }
-.pulse.d3 { animation-delay: 1.6s; }
-@keyframes pulse { 0%,100% { transform: scale(1); opacity: .5; } 50% { transform: scale(1.8); opacity: 1; } }
-.scan { animation: scan 5s ease-in-out infinite; }
-@keyframes scan { 0% { transform: translateY(0); opacity: 0; } 10% { opacity: .35; } 90% { opacity: .35; } 100% { transform: translateY(240px); opacity: 0; } }
-.node { transition: none; }
-.node rect { animation: glow 3s ease-in-out infinite; }
-@keyframes glow { 0%,100% { stroke-opacity: .8; } 50% { stroke-opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .halo, .flow, .pulse, .scan, .node rect { animation: none; } }
-</style>
-<rect width="1200" height="280" rx="24" fill="url(#bg)"/>
-<rect width="1200" height="280" rx="24" fill="url(#grid)"/>
-<circle class="halo" cx="990" cy="140" r="250" fill="url(#halo)"/>
-<text x="64" y="58" fill="#a3ff5f" font-family="monospace" font-size="15" letter-spacing="4">CLOUD • AUTOMATION • SECURITY</text>
-<text x="60" y="132" fill="#f3fbff" font-family="Arial,sans-serif" font-size="58" font-weight="700">Ahmed Elsawy</text>
-<rect x="64" y="153" width="90" height="4" rx="2" fill="url(#neon)"/>
-<text x="64" y="199" fill="#c5d8df" font-family="Arial,sans-serif" font-size="27">DevOps Engineer / DevSecOps</text>
-<text x="64" y="237" fill="#83a5b0" font-family="monospace" font-size="15">BUILD · AUTOMATE · SECURE · OBSERVE</text>
-<g transform="translate(790 30)" fill="none" stroke="url(#neon)" stroke-width="2">
- <rect class="node" x="90" y="0" width="180" height="42" rx="10"/>
- <path class="flow" d="M180 42V70"/><path class="flow" d="M45 70H315"/>
- <path class="flow" d="M45 70V97"/><path class="flow" d="M180 70V97"/><path class="flow" d="M315 70V97"/>
- <rect x="0" y="97" width="90" height="48" rx="10"/><rect x="135" y="97" width="90" height="48" rx="10"/><rect x="270" y="97" width="90" height="48" rx="10"/>
- <path class="flow" d="M45 145V192H90" opacity=".6"/><path class="flow" d="M180 145V173" opacity=".6"/><path class="flow" d="M315 145V192H270" opacity=".6"/>
- <rect x="90" y="173" width="180" height="38" rx="9"/>
-</g>
-<g font-family="Arial,sans-serif" fill="#eaf5f7" font-size="12" text-anchor="middle">
- <text x="970" y="57">Automation</text><text x="835" y="157">Control</text><text x="970" y="157">Worker 01</text><text x="1105" y="157">Worker 02</text><text x="970" y="197">Observability</text>
-</g>
-<g fill="#a3ff5f">
- <circle class="pulse" cx="835" cy="126" r="4"/><circle class="pulse d2" cx="970" cy="126" r="4"/><circle class="pulse d3" cx="1105" cy="126" r="4"/>
-</g>
-<rect class="scan" x="0" y="0" width="1200" height="2" fill="#a3ff5f"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t d">
+<title id="t">Ahmed Elsawy — Cloud, DevOps and Networking</title><desc id="d">Dark profile banner with an animated orbital network and Linux terminal prompt.</desc>
+<defs><radialGradient id="halo" cx=".82" cy=".5" r=".5"><stop stop-color="#273c18"/><stop offset="1" stop-color="#080b0e"/></radialGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".85" fill="#bdff59" opacity=".12"/></pattern></defs>
+<style>.orbit{transform-origin:958px 158px;animation:spin 25s linear infinite}.reverse{transform-origin:958px 158px;animation:spin 17s linear infinite reverse}.signal{animation:flow 2s linear infinite;stroke-dasharray:4 10}.cursor{animation:blink 1s step-end infinite}@keyframes spin{to{transform:rotate(360deg)}}@keyframes flow{to{stroke-dashoffset:-28}}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.orbit,.reverse,.signal,.cursor{animation:none}}</style>
+<rect width="1200" height="330" rx="22" fill="url(#halo)"/><rect width="1200" height="330" rx="22" fill="url(#grid)"/><rect x="1" y="1" width="1198" height="328" rx="21" fill="none" stroke="#364239"/>
+<g font-family="monospace"><circle cx="58" cy="51" r="5" fill="#bdff59"/><text x="75" y="57" fill="#bdff59" font-size="19">Sohag, Egypt · Open to internships</text></g>
+<g font-family="Arial,sans-serif" font-weight="700" font-size="75" fill="#f4f6ed"><text x="48" y="145">Ahmed</text><text x="48" y="221">Elsawy<tspan fill="#bdff59">.</tspan></text></g>
+<text x="52" y="270" font-family="monospace" font-size="23" fill="#e4e9df"><tspan fill="#bdff59">&gt;</tspan> Cloud Infrastructure / DevOps<tspan class="cursor" fill="#bdff59">_</tspan></text>
+<text x="52" y="303" font-family="Arial,sans-serif" font-size="17" fill="#9aafa7">Computer Science · Networks · Linux · Automation</text>
+<g fill="none" stroke="#8ca46d" stroke-opacity=".4"><circle cx="958" cy="158" r="144"/><circle cx="958" cy="158" r="114"/><circle cx="958" cy="158" r="85"/><ellipse cx="958" cy="158" rx="64" ry="114"/><ellipse cx="958" cy="158" rx="114" ry="42"/><path d="M844 158H1072M958 44V272"/></g>
+<g class="orbit"><circle cx="1102.00" cy="158.00" r="4" fill="#bdff59"/><circle cx="1082.71" cy="230.00" r="2" fill="#79915c"/><circle cx="1030.00" cy="282.71" r="2" fill="#79915c"/><circle cx="958.00" cy="302.00" r="4" fill="#bdff59"/><circle cx="886.00" cy="282.71" r="2" fill="#79915c"/><circle cx="833.29" cy="230.00" r="2" fill="#79915c"/><circle cx="814.00" cy="158.00" r="4" fill="#bdff59"/><circle cx="833.29" cy="86.00" r="2" fill="#79915c"/><circle cx="886.00" cy="33.29" r="2" fill="#79915c"/><circle cx="958.00" cy="14.00" r="4" fill="#bdff59"/><circle cx="1030.00" cy="33.29" r="2" fill="#79915c"/><circle cx="1082.71" cy="86.00" r="2" fill="#79915c"/><circle cx="958" cy="14" r="7" fill="#bdff59"/></g><g class="reverse" fill="none" stroke="#bdff59" stroke-width="2"><path d="M958 44 A114 114 0 0 1 1072 158"/><path d="M958 272 A114 114 0 0 1 844 158"/><circle cx="1072" cy="158" r="4" fill="#bdff59"/></g>
+<circle cx="958" cy="158" r="70" fill="#111914" stroke="#bdff59"/><path d="M928 139l22 19-22 19m35 3h23" fill="none" stroke="#bdff59" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+<g font-family="monospace" font-size="15" font-weight="bold" fill="#f3f6ed" text-anchor="middle"><rect x="783" y="63" width="72" height="37" rx="10" fill="#15201c" stroke="#698a50"/><text x="819" y="87">AWS</text><rect x="1051" y="103" width="88" height="37" rx="10" fill="#15201c" stroke="#698a50"/><text x="1095" y="127">K8s</text><rect x="873" y="239" width="90" height="37" rx="10" fill="#15201c" stroke="#698a50"/><text x="918" y="263">Linux</text></g>
 </svg>

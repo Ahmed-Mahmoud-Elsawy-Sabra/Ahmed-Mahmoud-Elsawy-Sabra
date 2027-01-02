@@ -1,45 +1,24 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Ahmed Elsawy — DevOps Engineer / DevSecOps" width="100%" />
+<img src="assets/profile-banner.svg" width="100%" alt="Ahmed Elsawy — Cloud, DevOps and Networking" />
 
-<a href="https://www.linkedin.com/in/ahmed-mahmoud-elsawy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:ahmedmahmoudelsawysabra@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/Ahmed-Mahmoud-Elsawy-Sabra"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://drive.google.com/file/d/1QH49ej36xA4Ak6VbkttR3r14etbtS4Zg/view"><img src="https://img.shields.io/badge/Resume-2563EB?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+<strong>DevOps Intern · Computer Science student · Networking</strong>
 
-**DevOps Intern · Cloud Infrastructure · Networking**
+<a href="https://ahmed-mahmoud-elsawy-sabra.github.io/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-bdff59?style=for-the-badge&logo=githubpages&logoColor=080b0e" alt="Explore portfolio" /></a>
 
-Kubernetes · Ansible · Jenkins · AWS · Observability
+<a href="https://www.linkedin.com/in/ahmed-mahmoud-elsawy/"><img src="https://img.shields.io/badge/LinkedIn-18251b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ahmedmahmoudelsawysabra@gmail.com"><img src="https://img.shields.io/badge/Email-18251b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/Ahmed-Mahmoud-Elsawy-Sabra"><img src="https://img.shields.io/badge/GitHub-18251b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://drive.google.com/file/d/1QH49ej36xA4Ak6VbkttR3r14etbtS4Zg/view"><img src="https://img.shields.io/badge/Resume-18251b?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+<a href="https://www.credly.com/users/ahmed-mahmoud-elsawy-sabra."><img src="https://img.shields.io/badge/Credly-18251b?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" /></a>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=BDFF59&center=true&vCenter=true&width=520&lines=Cloud+Infrastructure;DevOps+%26+Automation;Linux+%26+Networking;Kubernetes+%26+Observability" alt="Cloud infrastructure, DevOps, Linux and Kubernetes" />
+
+[About](#about) · [Projects](#featured-projects) · [Stack](#technology-stack) · [Activity](#github-activity) · [Contact](#contact)
 
 </div>
 
-
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=650&lines=Cloud+Infrastructure;DevOps+%26+Automation;Linux+%26+Networking;Kubernetes+%26+Observability" alt="Cloud infrastructure, DevOps, Linux and Kubernetes" /></p>
-<p align="center"><a href="https://ahmed-mahmoud-elsawy-sabra.github.io/"><img src="https://img.shields.io/badge/Explore_Portfolio-0891B2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a> <a href="https://www.credly.com/users/ahmed-mahmoud-elsawy-sabra."><img src="https://img.shields.io/badge/Credly_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly badges" /></a></p>
-
-## ⚡ Engineering Dashboard
-
-<div align="center">
-<img src="assets/engineering-dashboard.svg" alt="Engineering dashboard: infrastructure, orchestration, delivery and observability" width="100%" />
-
-<img src="https://komarev.com/ghpvc/?username=Ahmed-Mahmoud-Elsawy-Sabra&style=flat-square&color=22d3ee&label=PROFILE+VIEWS" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Ahmed-Mahmoud-Elsawy-Sabra?style=flat-square&logo=github&label=FOLLOWERS" alt="GitHub followers" />
-<img src="https://img.shields.io/github/stars/Ahmed-Mahmoud-Elsawy-Sabra?style=flat-square&logo=github&label=TOTAL%20STARS" alt="GitHub stars" />
-</div>
-
-## 🧭 Terminal Access
-
-<div align="center">
-<img src="assets/terminal-preview.svg" alt="Animated terminal-style introduction" width="100%" />
-
-<a href="#about">about</a>　·　
-<a href="#projects">projects</a>　·　
-<a href="#-technology-orbit">stack</a>　·　
-<a href="#-research-focus">research</a>　·　
-<a href="#-github-activity">activity</a>
-</div>
-
-> A terminal-inspired navigation panel for this README. GitHub sanitizes embedded scripts, so this is a visual preview with working section links rather than an executable shell.
+<img src="assets/terminal-preview.svg" alt="Animated terminal introduction" width="100%" />
 
 ## About
 
@@ -50,9 +29,7 @@ Computer Science student focused on networking, with hands-on work in Linux admi
 - **Background:** Computer Science — Sohag University
 - **Contact:** [Portfolio](https://ahmed-mahmoud-elsawy-sabra.github.io/) · [LinkedIn](https://www.linkedin.com/in/ahmed-mahmoud-elsawy/) · [Email](mailto:ahmedmahmoudelsawysabra@gmail.com)
 
-## Projects
-
-<div align="center"><img src="assets/kubernetes-topology.svg" alt="Animated conceptual Kubernetes topology" width="100%" /></div>
+## Featured projects
 
 ### [Smart Meds — infrastructure and Kubernetes](https://github.com/nhahub/NHA-4-145/tree/ansible-k8s)
 
@@ -76,17 +53,20 @@ A Bash utility for sampling CPU, memory, and disk use, recording results, and fl
 
 Ansible training examples for Jenkins, Prometheus and Node Exporter, with syntax checks and original contributors credited. End-to-end installation still needs lab validation.
 
-## Currently working on
+<details>
+<summary><strong>Explore the animated cloud-native delivery and traffic flow</strong></summary>
 
-Making my labs more reproducible, improving automated tests, and learning how to troubleshoot infrastructure rather than only deploy it.
+<img src="assets/kubernetes-topology.svg" alt="Illustrative Kubernetes traffic flow and CI/CD topology" width="100%" />
 
-[GitHub repositories](https://github.com/Ahmed-Mahmoud-Elsawy-Sabra?tab=repositories)
+This is a conceptual topology, separate from the Smart Meds repository's configured three-node cluster.
 
-## 🪐 Technology Orbit
+</details>
 
-<div align="center">
-<img src="assets/tech-orbit.svg" alt="Cloud and DevOps technology orbit" width="100%" />
-</div>
+## Technology stack
+
+<img src="assets/engineering-dashboard.svg" alt="Infrastructure, delivery, security and observability toolbox" width="100%" />
+
+<img src="assets/tech-orbit.svg" alt="Animated technology orbit" width="100%" />
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=aws,linux,bash,terraform,python,docker,kubernetes,ansible,jenkins,git&theme=dark" alt="AWS, Linux, Bash, Terraform, Python, Docker, Kubernetes, Ansible, Jenkins and Git" />
@@ -99,20 +79,25 @@ Making my labs more reproducible, improving automated tests, and learning how to
 <img src="https://img.shields.io/badge/Promtail-F5A800?style=flat-square&logo=grafana&logoColor=111111" alt="Promtail" />
 </div>
 
-## 🔬 Research Focus
+<img src="assets/platform-workflow.svg" width="100%" alt="Animated platform engineering workflow" />
 
-My Kubernetes security benchmark is ongoing; live measurements are pending.
+## Currently working on
 
-## 📈 GitHub Activity
+Making my cloud and network labs reproducible, improving automated tests and getting better at troubleshooting. My Kubernetes security research is in progress, with live measurements pending.
+
+## GitHub activity
 
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ahmed-Mahmoud-Elsawy-Sabra&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" alt="GitHub profile statistics" />
-<img width="49%" src="https://streak-stats.demolab.com?user=Ahmed-Mahmoud-Elsawy-Sabra&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=C9D1D9&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" alt="GitHub contribution streak" />
+<img src="https://komarev.com/ghpvc/?username=Ahmed-Mahmoud-Elsawy-Sabra&style=flat-square&color=bdff59&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Ahmed-Mahmoud-Elsawy-Sabra?style=flat-square&logo=github&label=FOLLOWERS" alt="GitHub followers" />
 <br/><br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmed-Mahmoud-Elsawy-Sabra&bg_color=0d1117&color=c9d1d9&line=22d3ee&point=a3ff5f&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ahmed-Mahmoud-Elsawy-Sabra&show_icons=true&hide_border=true&bg_color=080b0e&title_color=BDFF59&icon_color=9dcf8d&text_color=C9D1D9&rank_icon=github" alt="GitHub profile statistics" />
+<img width="49%" src="https://streak-stats.demolab.com?user=Ahmed-Mahmoud-Elsawy-Sabra&hide_border=true&background=080b0e&ring=BDFF59&fire=9dcf8d&currStreakLabel=BDFF59&sideLabels=C9D1D9&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" alt="GitHub contribution streak" />
+<br/><br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmed-Mahmoud-Elsawy-Sabra&bg_color=080b0e&color=c9d1d9&line=bdff59&point=a3ff5f&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
 </div>
 
-### 🐍 Contribution Snake
+### Contribution snake
 
 <div align="center">
 <picture>
@@ -120,4 +105,15 @@ My Kubernetes security benchmark is ongoing; live measurements are pending.
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ahmed-Mahmoud-Elsawy-Sabra/Ahmed-Mahmoud-Elsawy-Sabra/output/github-contribution-grid-snake.svg" />
   <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Ahmed-Mahmoud-Elsawy-Sabra/Ahmed-Mahmoud-Elsawy-Sabra/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
+</div>
+
+
+## Contact
+
+<div align="center">
+
+[Portfolio](https://ahmed-mahmoud-elsawy-sabra.github.io/) · [LinkedIn](https://www.linkedin.com/in/ahmed-mahmoud-elsawy/) · [Email](mailto:ahmedmahmoudelsawysabra@gmail.com) · [Repositories](https://github.com/Ahmed-Mahmoud-Elsawy-Sabra?tab=repositories)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080b0e,100:bdff59&height=100&section=footer" alt="" width="100%" />
+
 </div>
