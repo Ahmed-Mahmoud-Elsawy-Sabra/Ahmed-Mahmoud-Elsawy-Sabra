@@ -13,6 +13,10 @@ Kubernetes · Ansible · Jenkins · AWS · Observability
 
 </div>
 
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=650&lines=Cloud+Infrastructure;DevOps+%26+Automation;Linux+%26+Networking;Kubernetes+%26+Observability" alt="Cloud infrastructure, DevOps, Linux and Kubernetes" /></p>
+<p align="center"><a href="https://ahmed-mahmoud-elsawy-sabra.github.io/"><img src="https://img.shields.io/badge/Explore_Portfolio-0891B2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a> <a href="https://www.credly.com/users/ahmed-mahmoud-elsawy-sabra."><img src="https://img.shields.io/badge/Credly_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly badges" /></a></p>
+
 ## ⚡ Engineering Dashboard
 
 <div align="center">
@@ -30,9 +34,9 @@ Kubernetes · Ansible · Jenkins · AWS · Observability
 
 <a href="#about">about</a>　·　
 <a href="#projects">projects</a>　·　
-<a href="#technology-orbit">stack</a>　·　
-<a href="#research-focus">research</a>　·　
-<a href="#github-activity">activity</a>
+<a href="#-technology-orbit">stack</a>　·　
+<a href="#-research-focus">research</a>　·　
+<a href="#-github-activity">activity</a>
 </div>
 
 > A terminal-inspired navigation panel for this README. GitHub sanitizes embedded scripts, so this is a visual preview with working section links rather than an executable shell.
